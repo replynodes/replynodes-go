@@ -1,7 +1,7 @@
 # ReplyNodes Go SDK
 
 The ReplyNodes Go SDK is a small, idiomatic Go client for the canonical v1
-read-only API. The public package is at the module root; the OpenAPI client
+API. The public package is at the module root; the OpenAPI client
 under `internal/generated` is regenerated and is not part of the stable
 surface.
 
